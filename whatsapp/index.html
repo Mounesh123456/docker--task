@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WhatsApp Interface</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #ece5dd;
+      margin: 0;
+      padding: 0;
+    }
+    .chat-container {
+      max-width: 400px;
+      margin: 20px auto;
+      background: #fff;
+      border: 1px solid #ccc;
+      display: flex;
+      flex-direction: column;
+      height: 600px;
+    }
+    .header {
+      background: #075E54;
+      color: #fff;
+      padding: 10px;
+      text-align: center;
+      font-weight: bold;
+    }
+    .messages {
+      flex: 1;
+      padding: 10px;
+      overflow-y: auto;
+      background: #ece5dd;
+    }
+    .message {
+      margin: 10px 0;
+      padding: 8px 12px;
+      border-radius: 8px;
+      max-width: 70%;
+      font-size: 14px;
+    }
+    .sent {
+      background: #dcf8c6;
+      align-self: flex-end;
+    }
+    .received {
+      background: #fff;
+      align-self: flex-start;
+      border: 1px solid #ddd;
+    }
+    .input-bar {
+      display: flex;
+      padding: 10px;
+      background: #f0f0f0;
+    }
+    .input-bar input {
+      flex: 1;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+      outline: none;
+    }
+    .input-bar button {
+      margin-left: 10px;
+      padding: 8px 12px;
+      background: #075E54;
+      color: #fff;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="chat-container">
+    <div class="header">WhatsApp Clone</div>
+    <div class="messages">
+      <div class="message received">Hey, how are you?</div>
+      <div class="message sent">I’m good! What about you?</div>
+      <div class="message received">Doing great, thanks!</div>
+    </div>
+    <div class="input-bar">
+      <input type="text" placeholder="Type a message...">
+      <button>Send</button>
+    </div>
+  </div>
+</body>
+</html>

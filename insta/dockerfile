@@ -1,0 +1,4 @@
+FROM httpd
+COPY index.html /usr/local/apace2/htdocs/index.html
+EXPOSE 80
+

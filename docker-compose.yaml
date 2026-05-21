@@ -1,0 +1,16 @@
+version: '3'
+services:
+  insta:
+    build: ./insta
+    ports:
+      - "8033:80"
+
+  whatsapp:
+    build: ./whatsapp
+    ports:
+      - "8034:80"
+
+  facebook:
+    build: ./facebook
+    ports:
+      - "8085:80"
